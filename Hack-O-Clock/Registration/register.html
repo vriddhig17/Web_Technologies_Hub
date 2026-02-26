@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hack O Clock Registration</title>
+<link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Hack O Clock 2026</h1>
+        <p class="subtitle">Register your team now 🚀</p>
+
+        <form id="form">
+
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required>
+
+            <label>College / Organization</label>
+            <input type="text" id="college" required>
+
+            <label>Team Size</label>
+            <select id="team" required>
+                <option value="">Select</option>
+                <option>1 Member</option>
+                <option>2 Members</option>
+                <option>3 Members</option>
+                <option>4 Members</option>
+            </select>
+
+            <label>Project Idea</label>
+            <textarea id="idea"></textarea>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p id="msg"></p>
+
+    </div>
+
+</div>
+
+<script src="register.js"></script>
+</body>
+</html>
